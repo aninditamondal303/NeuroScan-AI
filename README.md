@@ -1,5 +1,7 @@
 # NeuroScan AI
 
+> **Archived.** This was an early prototype. Its brain-MRI classifier was developed further in [TriScan AI](https://github.com/aninditamondal303/QIHGNN-MSCA-Quantum-Inspired-Hypergraph-Neural-Network-for-Multi-Organ-Segmentation-Prognosis).
+
 A research and teaching prototype that classifies a **single 2D brain MRI slice** as glioma, meningioma, pituitary tumour or no tumour, using a model you train locally. It shows the score for every class, says when it cannot decide, and explains its output with Grad-CAM.
 
 > **Not a medical device.** NeuroScan has not been clinically validated. A "no tumour" output does not rule out a tumour. Do not use it to diagnose, treat or rule out any condition.
@@ -352,4 +354,4 @@ docs/             architecture and model card
 - Dataset: *Brain Tumor MRI Dataset*, Masoud Nickparvar, Kaggle. It combines images from figshare, SARTAJ and Br35H. Check the licence shown on the Kaggle page before redistributing any images; this repository contains none.
 - EfficientNet (Tan and Le, 2019), Grad-CAM (Selvaraju et al., 2017), temperature scaling (Guo et al., 2017), Mahalanobis OOD scoring (Lee et al., 2018).
 
-Licence: not yet chosen. Add a `LICENSE` file before publishing if you want others to reuse the code.
+Licence: MIT (see [LICENSE](LICENSE)). The dataset is not included and keeps its own terms.
